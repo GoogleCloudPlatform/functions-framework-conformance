@@ -24,7 +24,13 @@ runs:
         INPUTS_CLIENT_VERSION: ${{ inputs.client-version }}
     - name: Move client to cache-path
       # 'mv' fails if the src and dest path are the same, so move it to a temp first just in case
-      run: mv ~/go/bin/client /tmp/client && mv /tmp/client ${INPUTS_CACHE_PATH}
+      run: |
+        dest="${INPUTS_CACHE_PATH/#\~\//$HOME/}"
+        if [ "$dest" = "~" ]; then
+          dest="$HOME"
+        fi
+        mkdir -p "$(dirname "$dest")"
+        mv ~/go/bin/client /tmp/client && mv /tmp/client "$dest"
       shell: bash
       env:
         INPUTS_CACHE_PATH: ${{ inputs.cache-path }}
