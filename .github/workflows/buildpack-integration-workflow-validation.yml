@@ -4,6 +4,10 @@ on:
         branches:
             - main
     pull_request:
+
+permissions:
+    contents: read
+
 jobs:
     validate-workflow:
         strategy:
@@ -19,3 +23,4 @@ jobs:
             cloudevent-builder-target: ''
             builder-url: ${{ matrix.builder-url }}
             conformance-client-version: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}
+            conformance-action-version: ${{ github.event_name == 'pull_request' && github.event.pull_request.head.sha || github.sha }}

@@ -41,18 +41,18 @@ type Event struct {
 
 var Events = map[string]Event{[[ range $k, $v := . ]]
 	"[[ $k ]]": {
-		Input: EventData{[[ if $v.LegacyInput ]]
+		Input: [[ if or $v.LegacyInput $v.CloudEventInput ]]EventData{[[ if $v.LegacyInput ]]
 			LegacyEvent: [[ $v.LegacyInput ]],[[ end ]][[ if $v.CloudEventInput ]]
 			CloudEvent: [[ $v.CloudEventInput ]],[[ end ]]
-		},
-		Output: EventData{[[ if $v.LegacyOutput ]]
+		},[[ else ]]EventData{},[[ end ]]
+		Output: [[ if or $v.LegacyOutput $v.CloudEventOutput ]]EventData{[[ if $v.LegacyOutput ]]
 			LegacyEvent: [[ $v.LegacyOutput ]],[[ end ]][[ if $v.CloudEventOutput ]]
 			CloudEvent: [[ $v.CloudEventOutput ]],[[ end ]]
-		},
-		ConvertedOutput: EventData{[[ if $v.ConvertedLegacyOutput ]]
+		},[[ else ]]EventData{},[[ end ]]
+		ConvertedOutput: [[ if or $v.ConvertedLegacyOutput $v.ConvertedCloudEventOutput ]]EventData{[[ if $v.ConvertedLegacyOutput ]]
 			LegacyEvent: [[ $v.ConvertedLegacyOutput ]],[[ end ]][[ if $v.ConvertedCloudEventOutput ]]
 			CloudEvent: [[ $v.ConvertedCloudEventOutput ]],[[ end ]]
-		},
+		},[[ else ]]EventData{},[[ end ]]
 	},
 [[ end ]]}
 `
