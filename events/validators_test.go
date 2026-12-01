@@ -45,23 +45,23 @@ func TestValidateCloudEvent(t *testing.T) {
 
 func TestPrintValidationInfos(t *testing.T) {
 	vis := []*ValidationInfo{
-		&ValidationInfo{
+		{
 			Name: "with error",
 			Errs: []error{
 				fmt.Errorf("first error"),
 			},
 		},
-		&ValidationInfo{
+		{
 			Name: "with multiple errors",
 			Errs: []error{
 				fmt.Errorf("first error"),
 				fmt.Errorf("second error"),
 			},
 		},
-		&ValidationInfo{
+		{
 			Name: "passed",
 		},
-		&ValidationInfo{
+		{
 			Name:          "skipped",
 			SkippedReason: "skipping",
 		},
@@ -89,10 +89,10 @@ func TestPrintValidationInfos(t *testing.T) {
 	}
 
 	passedVIs := []*ValidationInfo{
-		&ValidationInfo{
+		{
 			Name: "passed",
 		},
-		&ValidationInfo{
+		{
 			Name:          "skipped",
 			SkippedReason: "skipping",
 		},

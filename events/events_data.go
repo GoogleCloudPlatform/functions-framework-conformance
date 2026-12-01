@@ -117,8 +117,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db1": {
@@ -193,8 +192,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db2": {
@@ -275,8 +273,7 @@ var Events = map[string]Event{
   }
 }`),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db3": {
@@ -341,8 +338,7 @@ var Events = map[string]Event{
   }
 }`),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db4": {
@@ -443,8 +439,7 @@ var Events = map[string]Event{
   }
 }`),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db5": {
@@ -557,8 +552,7 @@ var Events = map[string]Event{
   }
 }`),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db6": {
@@ -677,8 +671,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db7": {
@@ -781,8 +774,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-db8": {
@@ -928,8 +920,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-dbdelete1": {
@@ -1004,8 +995,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firebase-dbdelete2": {
@@ -1072,8 +1062,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firestore_complex": {
@@ -1405,8 +1394,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"firestore_simple": {
@@ -1612,8 +1600,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"legacy_pubsub": {
@@ -1790,8 +1777,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"pubsub_text": {
@@ -1880,8 +1866,7 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 
 	"storage": {
@@ -2011,7 +1996,6 @@ var Events = map[string]Event{
 }
 `),
 		},
-		ConvertedOutput: EventData{
-		},
+		ConvertedOutput: EventData{},
 	},
 }
